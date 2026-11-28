@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #fff8f6;
+  --color-surface-bright: #fff8f6;
+  --color-surface-dim: #e6d7d2;
+  --color-surface-variant: #eedfda;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fff1ec;
+  --color-surface-container: #faebe6;
+  --color-surface-container-high: #f4e5e0;
+  --color-surface-container-highest: #eedfda;
+
+  --color-background: #fff8f6;
+  --color-on-background: #211a17;
+  --color-on-surface: #211a17;
+  --color-on-surface-variant: #4e4639;
+  --color-outline: #7f7667;
+  --color-outline-variant: #d1c5b4;
+
+  --color-primary: #775a19;
+  --color-primary-container: #c5a059;
+  --color-primary-fixed: #ffdea5;
+  --color-primary-fixed-dim: #e9c176;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #4e3700;
+  --color-on-primary-fixed: #261900;
+  --color-on-primary-fixed-variant: #5d4201;
+  --color-surface-tint: #775a19;
+
+  --color-secondary: #865046;
+  --color-secondary-container: #feb8ab;
+  --color-secondary-fixed: #ffdad3;
+  --color-secondary-fixed-dim: #fbb6a8;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #7a473d;
+  --color-on-secondary-fixed: #351009;
+  --color-on-secondary-fixed-variant: #6a3930;
+
+  --color-tertiary: #755847;
+  --color-tertiary-container: #c29e8a;
+  --color-tertiary-fixed: #ffdbc8;
+  --color-tertiary-fixed-dim: #e5bfa9;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #4f3526;
+  --color-on-tertiary-fixed: #2b1709;
+  --color-on-tertiary-fixed-variant: #5c4131;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  --color-inverse-surface: #372f2b;
+  --color-inverse-on-surface: #fdeee8;
+  --color-inverse-primary: #e9c176;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  .print-only-container {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

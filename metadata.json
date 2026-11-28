@@ -1,0 +1,6 @@
+{
+  "name": "Nuraya Atelier — Kurti & Hijab Business Management",
+  "description": "Executive financial, couture inventory, Bangladesh courier logistics, and Royale loyalty management dashboard for Nuraya Haute Modest Couture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
